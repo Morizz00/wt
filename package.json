@@ -1,0 +1,11 @@
+{
+  "name": "webtech",
+  "version": "1.0.0",
+  "description": "Web Technologies lab programs 1-15. Run: npx github:Morizz00/webtech prog1",
+  "bin": { "webtech": "bin/webtech.js" },
+  "files": ["bin", "programs", "FIXES.md", "README.md"],
+  "engines": { "node": ">=14" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/Morizz00/webtech.git" },
+  "keywords": ["web-technologies", "lab", "osmania", "html", "react", "express", "mongodb"]
+}

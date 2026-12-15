@@ -1,0 +1,10 @@
+Steps to be followed
+1. Create folder
+2. Open VS Code
+3. Goto file->open folder and select folder
+4. Click new file in the explorer window
+5. Name the file as index.js
+6. Type the Node.js code in index.js
+7. Goto Terminal->New Terminal
+8. In the terminal type node index.js and enter
+9. Open webbrowser and type url localhost:8080

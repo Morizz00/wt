@@ -1,0 +1,23 @@
+Steps to be followed
+1. Create folder
+2. Open VS Code
+3. Goto file->open folder and select folder
+4. Open terminal and execute:
+   - In College Proxy: npm config set proxy http://10.2.0.25:3128
+   - Run npm init -y
+5. Run npm install express
+6. Click new file in the explorer window
+7. Name the file as index.js
+8. Type the Node.js and Express code in index.js file
+9. Create Routes folder
+10. Name the file as login.js
+11. Type the Node.js and Express code in login.js
+12. Name the file as signup.js
+13. Type the Node.js and Express code in signup.js
+14. Goto Terminal->New Terminal
+15. In the terminal run node index.js
+16. Open webbrowser and type url :
+   - http://localhost:8080/
+   - http://localhost:8080/Signup
+   - http://localhost:8080/Login
+   - http://localhost:8080/display/nameabc/pwdabcd

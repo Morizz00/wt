@@ -1,0 +1,33 @@
+Steps to be followed
+1. Create folder, inside folder create folder RestService & folder spa
+//For RestService
+2. Open VS Code
+3. Goto file->open folder, open and select folder "RestService"
+4. Open terminal and execute:
+   i. In College Proxy: npm config set proxy http://10.2.0.25:3128
+   ii. Run npm init -y
+   iii. Run npm install express
+   iv. Run npm install cors
+5. Click new file in the explorer window
+6. Name the file as index.js
+7. Type the code in index.js file
+8. copy the files emarks.json, imarks.json and students.json
+9. Goto Terminal->New Terminal
+10. In the terminal run node index.js
+11. Open webbrowser and check url :
+   i. http://localhost:8080/students
+   ii. http://localhost:8080/imarks
+   iii. http://localhost:8080/emarks
+//For SPA
+12. Open VS Code
+13. Goto file->open folder, open spa folder and select folder spa
+14. Open terminal and execute:
+   i. In College Proxy: npm config set proxy http://10.2.0.25:3128
+   ii. npm install -g create-react-app
+15. npx create-react-app .
+16. npm start
+17. wait till installation completes and subfolders and files are created
+18. Open src and open App.js file
+19. Remove all statements from App.js file
+20. Save the App.js file and Reload the page in the web browser
+21. Type the code in App.js file

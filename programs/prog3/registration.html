@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Registration Form</title>
+</head>
+<body>
+ <h2>Student Registration Form</h2>
+
+ <form action="#" method="post">
+
+  <!-- Text field -->
+  Name: <input type="text" name="uname" placeholder="Enter your name">
+  <br><br>
+
+  <!-- Password field -->
+  Password: <input type="password" name="pwd">
+  <br><br>
+
+  <!-- Radio buttons (only one can be selected) -->
+  Gender:
+  <input type="radio" name="gender" value="male"> Male
+  <input type="radio" name="gender" value="female"> Female
+  <br><br>
+
+  <!-- Dropdown list -->
+  Branch:
+  <select name="branch">
+    <option value="cse">CSE</option>
+    <option value="it">IT</option>
+    <option value="ece">ECE</option>
+    <option value="eee">EEE</option>
+  </select>
+  <br><br>
+
+  <!-- List box (size shows several items; multiple allows many choices) -->
+  Languages Known:<br>
+  <select name="languages" size="4" multiple>
+    <option value="english">English</option>
+    <option value="hindi">Hindi</option>
+    <option value="telugu">Telugu</option>
+    <option value="urdu">Urdu</option>
+  </select>
+  <br><br>
+
+  <!-- Checkboxes (many can be selected) -->
+
+  Hobbies:
+  <input type="checkbox" name="hobby" value="reading"> Reading
+  <input type="checkbox" name="hobby" value="music"> Music
+  <input type="checkbox" name="hobby" value="sports"> Sports
+  <br><br>
+
+  <!-- Text area -->
+  Address:<br>
+  <textarea name="address" rows="4" cols="30"></textarea>
+  <br><br>
+
+  <!-- Submit and Reset buttons -->
+  <input type="submit" value="Register">
+  <input type="reset" value="Clear">
+
+ </form>
+</body>
+</html>

@@ -1,0 +1,11 @@
+Steps to be followed
+1. Create folder
+2. Open VS Code
+3. Goto file->open folder and select folder
+4. Open terminal and execute:
+   i. In College Proxy: npm config set proxy http://10.2.0.25:3128
+   ii. Run npm init -y
+   iii. Run npm install mongodb@4.1.0
+5. Click new file in the explorer window
+6. Name the file as index.js
+7. Type the code in index.js file

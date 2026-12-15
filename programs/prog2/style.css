@@ -1,0 +1,31 @@
+/* External CSS: shared by all pages */
+body {
+ font-family: Arial, sans-serif;
+ background-color: #f0f0f0;
+}
+
+#container {
+
+   width: 80%;
+
+   margin: auto;  /* centres the page */
+
+   background-color: white;
+
+}
+
+.menu {
+ background-color: #333;
+ padding: 10px;
+}
+
+.content {
+ padding: 15px;
+}
+
+#footer {
+ background-color: #333;
+ color: white;
+ text-align: center;
+ padding: 8px;
+}

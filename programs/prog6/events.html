@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Event Handling</title>
+ <style>
+
+  #box {
+    width: 250px;
+    padding: 30px;
+    background-color: lightgreen;
+    text-align: center;
+  }
+ </style>
+</head>
+
+<!-- load event: runs when the page finishes loading -->
+<body onload="alert('Page loaded successfully!')">
+
+ <h2>Event Handling Demo</h2>
+
+ <!-- submit event -->
+ <form onsubmit="return formSubmitted()">
+  Name: <input type="text" id="uname" placeholder="Click here">
+  <input type="submit" value="Submit">
+ </form>
+ <br>
+
+ <!-- mouseover and mouseout events (set in the script using DOM) -->
+ <div id="box">Move the mouse over me</div>
+ <br>
+
+ <!-- click event using onclick attribute -->
+ <button onclick="changeText()">Click Me (onclick)</button>
+
+ <!-- click event using addEventListener -->
+ <button id="btn2">Click Me (addEventListener)</button>
+
+ <p id="msg"></p>
+
+ <script>
+  // ---- submit event ----
+  function formSubmitted() {
+    var name = document.getElementById("uname").value;
+    alert("Form submitted. Hello " + name);
+    return false; // stay on the same page
+
+  }
+
+  // ---- focus and blur events using addEventListener ----
+  var nameBox = document.getElementById("uname");
+
+  nameBox.addEventListener("focus", function () {
+    nameBox.style.backgroundColor = "yellow"; // when cursor enters box
+  });
+
+  nameBox.addEventListener("blur", function () {
+    nameBox.style.backgroundColor = "white"; // when cursor leaves box
+  });
+
+  // ---- mouseover and mouseout events using DOM properties ----
+  var box = document.getElementById("box");
+
+  box.onmouseover = function () {
+    box.style.backgroundColor = "orange";
+    box.innerHTML = "Mouse is over the box";
+  };
+
+  box.onmouseout = function () {
+    box.style.backgroundColor = "lightgreen";
+    box.innerHTML = "Move the mouse over me";
+  };
+
+  // ---- click events ----
+  function changeText() {
+    document.getElementById("msg").innerHTML = "Button 1 was clicked (onclick)";
+  }
+
+  document.getElementById("btn2").addEventListener("click", function () {
+    document.getElementById("msg").innerHTML =
+
+      "Button 2 was clicked (addEventListener)";
+  });
+ </script>
+</body>
+</html>

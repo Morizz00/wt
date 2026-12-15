@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title><%= title %></title>
+</head>
+<body>
+ <h2><%= title %></h2>
+
+ <table border="1" cellpadding="8" cellspacing="0">
+  <tr>
+    <th>Roll No</th>
+    <th>Name</th>
+    <th>Branch</th>
+    <th>Marks</th>
+    <th>Result</th>
+  </tr>
+
+  <% students.forEach(function (s) { %>
+    <tr>
+     <td><%= s.rollno %></td>
+     <td><%= s.name %></td>
+     <td><%= s.branch %></td>
+
+     <td><%= s.marks %></td>
+     <td><%= s.marks >= 40 ? "Pass" : "Fail" %></td>
+    </tr>
+  <% }); %>
+ </table>
+</body>
+</html>

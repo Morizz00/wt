@@ -1,0 +1,27 @@
+Steps to be followed
+1. Create folder
+2. Inside folder create folder restservice and folder reactprogram
+//For REST Service
+3. Open VS Code
+4. Goto file->open folder, open and select folder "restservice"
+5. Open terminal and execute:
+   a. In College Proxy: npm config set proxy http://10.2.0.25:3128
+   b. Run npm init -y
+   c. Run npm install express
+   d. Run npm install mongodb@4.1.0
+   e. Run npm install cors
+   f. Run npm install multer
+6. Click new file in the explorer window
+7. Name the file as index.js
+8. Type the code in index.js file
+9. Open webbrowser and check url :
+   a. http://localhost:8080/retrieve
+For React Display
+10. Open VS Code
+11. Goto file->open folder, open and select folder "reactprogram"
+12. npm install -g create-react-app
+13. npx create-react-app . //make sure folder 10 is empty
+14. Open src and open App.js file
+15. Remove all statements from App.js file
+16. Type the code in App.js file
+17. npm start
