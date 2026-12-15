@@ -27,10 +27,10 @@ function parse(arg) {
 
 function usage() {
   console.log('Web Technologies lab programs\n');
-  console.log('  npx github:Morizz00/webtech list            list programs');
-  console.log('  npx github:Morizz00/webtech prog1           copy program 1 into ./prog1');
-  console.log('  npx github:Morizz00/webtech prog1 --print   print program 1 to the terminal');
-  console.log('  npx github:Morizz00/webtech all             copy all programs into ./webtech-programs\n');
+  console.log('  npx Morizz00/wt list            list programs');
+  console.log('  npx Morizz00/wt 1                copy program 1 into ./prog1');
+  console.log('  npx Morizz00/wt 1 --print   print program 1 to the terminal');
+  console.log('  npx Morizz00/wt all             copy all programs into ./webtech-programs\n');
   for (const n of Object.keys(TITLES)) console.log(`  prog${n}`.padEnd(9) + TITLES[n]);
 }
 
